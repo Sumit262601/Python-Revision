@@ -1,0 +1,121 @@
+1. You are working as a Data Analyst in an e-commerce company. Your manager wants to compare the sales and profit of products over 5 days.
+Given Data:
+days = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri']
+sales = [5000, 7000, 4000, 9000, 10000]
+expenses = [2000, 3000, 1500, 4000, 3500]
+Your tasks:
+	1. Calculate daily profit using sales and expenses.
+	2. Create 2 subplots.
+	3. First subplot: Display daily sales.
+	4. Second subplot: Display daily profit.
+	5. Identify the day with the highest profit.
+	6. Add titles, labels and grid.
+
+2. You are working as a Data Analyst in an educational institute. Your manager wants to understand students' academic performance.
+Given data:
+students = ['Aman', 'Rahul', 'Simran', 'Karan', 'Harpreet']
+python = [85, 45, 90, 35, 75]
+sql = [80, 55, 85, 40, 70]
+excel = [90, 60, 80, 30, 85]
+Your tasks:
+	1. Calculate the average marks of each student.
+	2. Create 3 subplots for Python, SQL and Excel.
+	3. Identify the student with the highest average.
+	4. Find students who scored below 40 in any subject.
+	5. Add proper titles and labels.
+
+3. You are working as a Data Analyst for a restaurant. The owner wants to understand daily business performance.
+days = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
+orders = [50, 65, 40, 80, 100, 120, 150]
+cancelled = [5, 8, 4, 10, 15, 12, 20]
+average_order_value = [200, 250, 180, 220, 300, 350, 400]
+Your tasks:
+1. Calculate successful orders.
+2. Calculate daily revenue using successful orders × average order value.
+3. Create 3 subplots:
+   - Daily orders.
+   - Successful vs cancelled orders.
+   - Daily revenue.
+4. Find the day with the highest revenue.
+5. Calculate the total weekly revenue.
+
+4. You are working as a Data Analyst for a retail shop. The manager wants to compare daily sales and profit for seven days. The shop spends ₹500 every day on expenses.
+
+Tasks:
+- Calculate daily profit.
+- Create two subplots: Daily Sales and Daily Profit.
+- Identify the day with the highest profit.
+days = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
+sales = [5000, 7000, 4500, 8000, 9000, 12000, 10000]
+expenses = [500, 500, 500, 500, 500, 500, 500]
+
+5. An e-commerce company sells Mobile, Laptop, and Tablet. The manager wants to identify which product generates the highest sales.
+
+Tasks:
+- Calculate total weekly sales for each product.
+- Create three subplots for product-wise sales.
+- Identify the best-selling product.
+days = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']
+mobile = [10, 15, 12, 18, 20, 25, 30]
+laptop = [5, 7, 6, 8, 10, 12, 15]
+tablet = [8, 10, 9, 12, 15, 18, 20]
+
+6. A clothing store wants to compare its sales performance over two years.
+
+Tasks:
+- Create two subplots for Year 1 and Year 2.
+- Calculate total yearly sales.
+- Identify the highest-sales month in each year.
+- Compare both years.
+months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun',
+          'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
+year_1 = [20000, 25000, 22000, 30000, 35000, 40000,
+          38000, 45000, 42000, 50000, 60000, 75000]
+year_2 = [25000, 28000, 30000, 35000, 40000, 45000,
+          42000, 50000, 48000, 55000, 65000, 85000]
+
+7. A company sets monthly sales targets and wants to check whether employees achieve those targets.
+
+Tasks:
+- Calculate the difference between target and actual sales.
+- Identify months where the target was achieved.
+- Create two subplots for target and actual sales.
+- Calculate the overall achievement percentage.
+months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun']
+target_sales = [50000, 60000, 55000, 70000, 80000, 90000]
+actual_sales = [55000, 50000, 60000, 65000, 85000, 95000]
+
+8. An educational institute wants to compare students' marks in three subjects.
+
+Tasks:
+- Create three subplots for Mathematics, Science and English.
+- Calculate each student's total marks.
+- Identify the topper.
+- Identify students who scored below 40 in any subject.
+students = ['Aman', 'Rahul', 'Simran', 'Karan', 'Harpreet']
+maths = [85, 45, 90, 35, 75]
+science = [80, 55, 85, 40, 70]
+english = [90, 60, 80, 30, 85]
+
+9. A coaching institute wants to understand whether attendance affects students' test performance.
+
+Tasks:
+- Create two subplots for attendance and test marks.
+- Calculate average attendance and average marks.
+- Identify students with attendance below 75%.
+- Compare attendance and marks.
+days = ['Day1', 'Day2', 'Day3', 'Day4', 'Day5',
+        'Day6', 'Day7', 'Day8', 'Day9', 'Day10']
+attendance = [90, 85, 70, 95, 60, 80, 75, 100, 65, 90]
+marks = [85, 80, 60, 95, 45, 75, 65, 98, 50, 88]
+
+10. A student receives marks in five subjects. The teacher wants to calculate the total and percentage.
+
+Tasks:
+- Calculate total marks.
+- Calculate percentage.
+- Create two subplots for subject-wise marks and percentage comparison.
+- Identify the highest and lowest scoring subjects.
+subjects = ['Python', 'SQL', 'Excel', 'PowerBI', 'Statistics']
+marks = [85, 78, 90, 65, 72]
+maximum_marks = [100, 100, 100, 100, 100]
